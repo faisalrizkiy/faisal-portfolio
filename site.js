@@ -72,6 +72,8 @@
         'projects.title': ['My Projects', 'Proyek Saya'],
         'quiz.desc': ['An interactive quiz website: players enter their name, answer questions, and their score goes into the Top 20 leaderboard. It includes background music and a Play Again button.', 'Website kuis interaktif: pemain memasukkan nama, menjawab pertanyaan, lalu skornya masuk ke papan peringkat Top 20. Dilengkapi musik latar dan tombol Main Lagi.'],
         'quiz.open': ['Open Quiz', 'Buka Quiz'],
+        'warmed.desc': ['A web-based cashier (POS) app for a food stall: pick menu items and spice level, choose dine-in or takeaway, pay by QRIS or cash with 10% tax, then generate a receipt (print or save as PNG). Includes order history, a best-seller recap, and data export.', 'Aplikasi kasir (POS) berbasis web untuk warung makan: pilih menu dan level pedas, pilih makan di tempat atau bawa pulang, bayar via QRIS atau tunai dengan pajak 10%, lalu buat struk (cetak atau simpan PNG). Dilengkapi riwayat pesanan, rekap menu terlaris, dan ekspor data.'],
+        'warmed.open': ['Open App', 'Buka Aplikasi'],
         'contact.title': ['Get in touch', 'Mari terhubung'],
         'contact.send': ['Send message', 'Kirim pesan'],
         'footer.text': ['© 2026 Rahmad Faisal Rizki. Built with HTML & CSS.', '© 2026 Rahmad Faisal Rizki. Dibuat dengan HTML & CSS.'],
